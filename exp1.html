@@ -1,223 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Explore the Outdoors</title>
-
-  <style>
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      color: #24312b;
-      background: #f4f7f2;
-    }
-
-    header {
-      padding: 24px 8%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      background: white;
-    }
-
-    .logo {
-      font-size: 1.4rem;
-      font-weight: bold;
-      color: #28734b;
-    }
-
-    nav a {
-      margin-left: 20px;
-      color: #24312b;
-      text-decoration: none;
-    }
-
-    nav a:hover {
-      color: #28734b;
-    }
-
-    .hero {
-      min-height: 420px;
-      padding: 80px 8%;
-      display: flex;
-      align-items: center;
-      color: white;
-      background:
-        linear-gradient(90deg, rgba(12, 35, 23, 0.8), rgba(12, 35, 23, 0.1)),
-        url("https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1600&q=80")
-        center/cover;
-    }
-
-    .hero-content {
-      max-width: 540px;
-    }
-
-    .hero h1 {
-      margin-bottom: 16px;
-      font-size: clamp(2.5rem, 6vw, 4rem);
-      line-height: 1.1;
-    }
-
-    .hero p {
-      margin-bottom: 24px;
-      font-size: 1.1rem;
-    }
-
-    .button {
-      display: inline-block;
-      padding: 12px 20px;
-      border: 0;
-      border-radius: 6px;
-      background: #81c784;
-      color: #102417;
-      font-weight: bold;
-      text-decoration: none;
-      cursor: pointer;
-    }
-
-    .button:hover {
-      background: #a5d6a7;
-    }
-
-    main {
-      padding: 55px 8%;
-    }
-
-    .section-title {
-      margin-bottom: 24px;
-      text-align: center;
-    }
-
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-    }
-
-    .card {
-      padding: 24px;
-      border-radius: 10px;
-      background: white;
-      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
-    }
-
-    .card h3 {
-      margin-bottom: 10px;
-      color: #28734b;
-    }
-
-    .newsletter {
-      margin-top: 50px;
-      padding: 32px;
-      border-radius: 10px;
-      background: #e2efe4;
-      text-align: center;
-    }
-
-    .newsletter input {
-      width: min(100%, 300px);
-      margin: 12px 8px 0 0;
-      padding: 12px;
-      border: 1px solid #b6c8b9;
-      border-radius: 6px;
-    }
-
-    footer {
-      padding: 20px;
-      background: #24312b;
-      color: white;
-      text-align: center;
-    }
-
-    @media (max-width: 600px) {
-      header {
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 12px;
-      }
-
-      nav a {
-        margin: 0 12px 0 0;
-      }
-
-      .hero {
-        min-height: 360px;
-      }
-    }
-  </style>
+    <meta charset="UTF-8">
+    <title>Shaik Sameer's Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        .container {
+            max-width: 600px;
+            background: white;
+            padding: 20px;
+            margin: auto;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            text-align: center;
+            color: #0056b3;
+        }
+        .info {
+            margin-bottom: 15px;
+        }
+        .label {
+            font-weight: bold;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.9em;
+            color: #777;
+        }
+    </style>
 </head>
-
 <body>
-  <header>
-    <div class="logo">Wild Trails</div>
-    <nav aria-label="Main navigation">
-      <a href="#about">About</a>
-      <a href="#trails">Trails</a>
-      <a href="#newsletter">Newsletter</a>
-    </nav>
-  </header>
-
-  <section class="hero">
-    <div class="hero-content">
-      <h1>Find your next adventure.</h1>
-      <p>Discover peaceful trails, fresh air, and beautiful places to explore.</p>
-      <a class="button" href="#trails">Explore trails</a>
+    <div class="container">
+        <h1>Shaik Sameer's Portfolio</h1>
+        <div class="info"><span class="label">Name:</span> Shaik Sameer</div>
+        <div class="info"><span class="label">Registration Number:</span> 24bce8087</div>
+        <div class="info"><span class="label">Address:</span> Kaligiri, Nellore District, Andhra Pradesh</div>
+        <div class="info"><span class="label">Phone:</span> 8317698155</div>
+        <div class="info"><span class="label">Email:</span> <a href="mailto:sameer.24bce8087@vitapstudent.ac.in">sameer.24bce8087@vitapstudent.ac.in</a></div>
+        <h2>Academic Details</h2>
+        <div class="info"><span class="label">10th Marks:</span> 85%</div>
+        <div class="info"><span class="label">Intermediate Marks:</span> 95.2%</div>
+        <div class="info"><span class="label">Current Studies:</span> B.Tech in Computer Science and Engineering (CSE) Core, VIT-AP University, Vijayawada</div>
+        <div class="footer">
+            &copy; 2026 Shaik Sameer
+        </div>
     </div>
-  </section>
-
-  <main>
-    <section id="about">
-      <h2 class="section-title">A little more time outside</h2>
-      <div class="cards" id="trails">
-        <article class="card">
-          <h3>Forest Walks</h3>
-          <p>Enjoy shaded paths and quiet moments beneath the trees.</p>
-        </article>
-
-        <article class="card">
-          <h3>Mountain Views</h3>
-          <p>Take on a scenic climb and enjoy the view from the top.</p>
-        </article>
-
-        <article class="card">
-          <h3>Family Adventures</h3>
-          <p>Find easy routes that everyone can enjoy together.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="newsletter" id="newsletter">
-      <h2>Get trail ideas in your inbox</h2>
-      <p>Sign up for occasional outdoor inspiration.</p>
-      <form id="signup-form">
-        <input type="email" id="email" placeholder="Your email address" required>
-        <button class="button" type="submit">Sign up</button>
-      </form>
-      <p id="message" aria-live="polite"></p>
-    </section>
-  </main>
-
-  <footer>
-    <p>&copy; 2026 Wild Trails. Keep exploring.</p>
-  </footer>
-
-  <script>
-    const form = document.querySelector("#signup-form");
-    const message = document.querySelector("#message");
-
-    form.addEventListener("submit", function (event) {
-      event.preventDefault();
-      const email = document.querySelector("#email").value;
-      message.textContent = `Thanks for signing up, ${email}!`;
-      form.reset();
-    });
-  </script>
 </body>
 </html>
